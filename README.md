@@ -1,4 +1,4 @@
-# Landing-Page--Elevate-Labs-Intern
+# Elevate-Labs-Intern
  Responsive Landing Page – Task 1
 
 📌 Project Overview
