@@ -1,0 +1,286 @@
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #000;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #080808;
+}
+
+.logo {
+    color: #e50914;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.nav-right {
+    display: flex;
+    gap: 15px;
+}
+
+.nav-right select {
+    padding: 8px 15px;
+    background: #222;
+    color: white;
+    border: 1px solid white;
+    border-radius: 4px;
+}
+
+.signin {
+    background: #e50914;
+    color: white;
+    border: none;
+    padding: 9px 18px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Hero */
+.hero {
+    min-height: 550px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+
+    background:
+        linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.85)),
+        url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba")
+        center/cover no-repeat;
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero h3 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+.email-box {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.email-box input {
+    width: 350px;
+    padding: 16px;
+    background: rgba(30,30,30,0.8);
+    border: 1px solid #aaa;
+    color: white;
+    border-radius: 4px;
+}
+
+.email-box button {
+    padding: 15px 25px;
+    background: #e50914;
+    border: none;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Trending */
+.trending {
+    padding: 50px 8%;
+}
+
+.trending h2,
+.features h2 {
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.movie-container {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+.movie {
+    width: 23%;
+    transition: transform 0.3s;
+}
+
+.movie:hover {
+    transform: scale(1.05);
+}
+
+.movie img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.movie h3 {
+    margin-top: 10px;
+}
+
+/* Features */
+.features {
+    padding: 40px 8%;
+}
+
+.feature-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.feature-card {
+    background: linear-gradient(135deg, #192044, #321b38);
+    padding: 30px 20px;
+    border-radius: 12px;
+    min-height: 170px;
+}
+
+.feature-card h3 {
+    margin-bottom: 15px;
+    color: #ffcccc;
+}
+
+.feature-card p {
+    color: #ddd;
+    line-height: 1.5;
+}
+
+/* Footer */
+footer {
+    border-top: 5px solid #333;
+    padding: 40px 8%;
+    color: #aaa;
+    line-height: 2;
+}
+
+/* Tablet Responsive */
+@media (max-width: 768px) {
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .movie-container {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .movie {
+        width: 100%;
+    }
+
+    .feature-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+
+    .navbar {
+        padding: 15px 5%;
+    }
+
+    .logo {
+        font-size: 25px;
+    }
+
+    .nav-right {
+        gap: 7px;
+    }
+
+    .nav-right select {
+        padding: 6px;
+        font-size: 12px;
+    }
+
+    .signin {
+        padding: 7px 10px;
+    }
+
+    .hero {
+        min-height: 500px;
+    }
+
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    .hero h3 {
+        font-size: 18px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    .email-box {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .email-box input {
+        width: 100%;
+    }
+
+    .email-box button {
+        width: 100%;
+    }
+
+    .trending,
+    .features {
+        padding: 30px 5%;
+    }
+
+    .movie-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .movie img {
+        height: 200px;
+    }
+
+    .movie h3 {
+        font-size: 14px;
+    }
+
+    .feature-container {
+        grid-template-columns: 1fr;
+    }
+
+    footer {
+        padding: 30px 5%;
+        font-size: 14px;
+    }
+}
